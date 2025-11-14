@@ -1,0 +1,11 @@
+# Executables
+*.exe
+*.EXE
+
+# Object files
+*.o
+*.obj
+
+# Compiled output
+*.com
+*.COM
